@@ -1,0 +1,7 @@
+#compiled binaries
+*.obj
+*.exe
+
+#vs code folder
+.vscode/
+.vs/
